@@ -27,3 +27,6 @@ This project was created to build an AI-powered virtual assistant capable of und
 
 ## Author
 Angala Dharshini
+## Output Screenshot
+
+![Screenshot](output.png)
